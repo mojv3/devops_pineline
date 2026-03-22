@@ -1,0 +1,22 @@
+{
+  "name": "devops_pineline",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "run": "node index.js",
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mojv3/devops_pineline.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mojv3/devops_pineline/issues"
+  },
+  "homepage": "https://github.com/mojv3/devops_pineline#readme"
+}
